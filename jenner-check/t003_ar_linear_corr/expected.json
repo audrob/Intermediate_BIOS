@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T08:45:00Z",
+  "_captured_run_id": "capture",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA df",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC REG data=df",
+    "NOTE: PROC CORR data=df"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

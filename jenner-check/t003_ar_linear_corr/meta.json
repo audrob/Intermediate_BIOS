@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ar_linear_corr",
+  "source_file": "6040 SAS Assignments/AR-Linear-Corr.sas",
+  "source_blob_sha": "5d4f3a4601c39e1d6c56c8e627bdc2d92aa6b813",
+  "source_commit": "579af7892800c4ddb403c8ebb2a66f1e931e8984",
+  "notes": "Multiple linear regression (PROC REG) with dummy-coded categorical predictor, plus PROC CORR (partial correlation controlling for X2, then a full correlation matrix). Original script reads a hardcoded local CSV path (C:\\Users\\arobe\\...\\DataHomework3.csv, 9 numeric columns); since the shipped runner uploads only the SAS source (no sibling data files), substituted the external file read for an inline DATALINES block of 20 rows with the same column shape. Dropped the trailing PROC STEPWISE call -- Jenner reports it as an unsupported procedure (not a bug, just not yet implemented), so it was removed rather than shipped as a guaranteed 'not available' note; PROC REG and PROC CORR (the bulk of the script) are unchanged."
+}

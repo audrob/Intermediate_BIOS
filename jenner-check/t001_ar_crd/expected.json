@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T08:30:00Z",
+  "_captured_run_id": "r_371f40d86a424be48ef4ce3684021ecb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA mydata1",
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Wrote mydata1 (15 rows, 2 columns).",
+    "NOTE: PROC GLM data=mydata1",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

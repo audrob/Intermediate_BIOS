@@ -1,0 +1,47 @@
+      The GLM Procedure      
+   Class Level Information   
+
+Class        Levels  Values  
+---------  --------  --------
+Treatment         3  1 2 3   
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+                            The GLM Procedure                             
+                       Dependent Variable: response                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       626.61429    313.30714     18.27    0.0003
+Error                  11       188.60000     17.14545                    
+Corrected Total        13       815.21429                                 
+
+R-Square  Coeff Var  Root MSE  Response Mean
+--------  ---------  --------  -------------
+0.768650    6.21328  4.140707      66.642857
+
+Source           DF  Type I SS  Mean Square   F Value    Pr > F
+---------  --------  ---------  -----------  --------  --------
+Treatment         2  626.61429    313.30714     18.27    0.0003
+
+Source           DF  Type III SS  Mean Square   F Value    Pr > F
+---------  --------  -----------  -----------  --------  --------
+Treatment         2    626.61429    313.30714     18.27    0.0003
+
+     Means for Effect: Treatment      
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1         58.20000   5.54076         5
+2         68.80000   3.11448         5
+3         74.50000   3.00000         5
+
+     Means for Effect: Treatment      
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1         58.20000   5.54076         5
+2         68.80000   3.11448         5
+3         74.50000   3.00000         5
+
