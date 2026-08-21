@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mydata1
+
+NOTE: Processing inline DATALINES (15 lines)
+NOTE: Invalid data for Response in line 15 3-3.
+RULE:     ----+----1
+15        3 X
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote mydata1 (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=mydata1
+
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.

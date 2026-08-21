@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ar_logit2",
+  "source_file": "6040 SAS Assignments/AR-Logit-2.sas",
+  "source_blob_sha": "5e671294b71c6b19aad3bf8465ce8b605904a9ac",
+  "source_commit": "579af7892800c4ddb403c8ebb2a66f1e931e8984",
+  "notes": "Logistic regression workflow (PROC MEANS, PROC FREQ with CMH/expected/sparse tables, two PROC LOGISTIC models) on a heart-disease-style dataset. Original script reads a hardcoded local CSV path (C:\\Users\\arobe\\...\\hw2_data.csv, 4 predictor columns for disease status/hypertension/sex/obesity); since the shipped runner uploads only the SAS source (no sibling data files), substituted the external file read for an inline DATALINES block of 20 rows with the same column shape (Y X1 X2 X3 X4). Dropped one disconnected `proc print data=freqcount;` line — freqcount is never created anywhere in the script (a pre-existing authoring bug, not something introduced here); everything else, including the two PROC LOGISTIC calls that rely on the implicit _last_ dataset, is unchanged."
+}

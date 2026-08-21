@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ar_crd",
+  "source_file": "6040 SAS Assignments/AR-CRD.sas",
+  "source_blob_sha": "c30d73b53da2e145334e8df12dc774e58c84dff4",
+  "source_commit": "579af7892800c4ddb403c8ebb2a66f1e931e8984",
+  "notes": "One-way completely randomized design ANOVA (PROC GLM) with inline DATALINES; a deliberate missing/invalid response value on the last row exercises SAS's MISSING statement handling. Shipped verbatim, no edits needed."
+}
